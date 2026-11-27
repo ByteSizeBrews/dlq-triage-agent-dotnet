@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DlqTriageAgent.Tests/DlqTriageAgent.Tests.csproj" />
+  <Project Path="DlqTriageAgent/DlqTriageAgent.csproj" />
+</Solution>

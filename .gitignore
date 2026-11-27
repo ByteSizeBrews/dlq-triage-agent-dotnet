@@ -1,0 +1,15 @@
+bin/
+obj/
+.vs/
+*.user
+
+# Loop traces written by the agent at runtime
+logs/
+*.jsonl
+
+# Private working notes
+notes/
+
+# Never commit credentials
+.env
+.env.*
